@@ -1,0 +1,7 @@
+Qué información muestra cada comando.
+cada comando es una  ventana para ver 
+que esta pasando dentro del servidor sin interfaz frafica
+
+Por qué es útil conocer información del sistema cuando se administra un servidor.
+conocer la información del sistema  es como tener  el tablero de un carro mientras manejas
+sin eso manejas aciegas
